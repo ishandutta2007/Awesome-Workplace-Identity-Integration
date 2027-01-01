@@ -1,12 +1,22 @@
-# Awesome-Workplace-Identity-Integration
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Workplace Identity Integration — Curated SaaS and Open-Source IAM, SCIM, and JML Lifecycle Tools" width="100%" />
+</p>
 
-## Top Workplace Identity Integration Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on HR-Driven Provisioning, SSO/SCIM Lifecycle & Self-Hosted Identity Platforms*  
+# 🔐 Awesome Workplace Identity Integration
+
+## 🌐 Top Workplace Identity Integration, IAM & SCIM Lifecycle Ecosystem
+
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on HR-Driven Provisioning, SSO/SCIM 2.0 Lifecycle, Joiner-Mover-Leaver (JML) Automation & Self-Hosted Identity Platforms*  
 **Last updated: March 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Workplace Identity Integration**. These tools connect the HR system of record—the source of truth for who works at the company—to the identity provider and downstream applications, automating joiner-mover-leaver (JML) provisioning so accounts are created on day one and revoked immediately on exit.
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Workplace Identity Integration**. These tools connect the HR system of record—the source of truth for who works at the company—to the identity provider (IdP) and downstream SaaS applications, automating joiner-mover-leaver (JML) provisioning, SAML/OIDC single sign-on (SSO), and SCIM 2.0 deprovisioning so accounts are created on day one and revoked immediately on exit.
 
 **Examples** include Okta, Rippling, JumpCloud, Microsoft Entra ID, Google Workspace, Slack, BetterCloud, ServiceNow, Envoy, Kisi, and their open-source equivalents (the category leaders and notable projects).
 
@@ -20,63 +30,53 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
+## Sector Overview & Market Dynamics
+
+The global Identity and Access Management (IAM) and workforce identity integration market is estimated at **$20B+ in annual revenue** (growing at ~13–15% CAGR), driven by zero-trust adoption and automated joiner-mover-leaver (JML) compliance. The market is **moderately fragmented**: hyperscalers (Microsoft Entra ID, Google Workspace) and pure-play IdP leaders (Okta) dominate core authentication, while specialized HR-IT platforms (Rippling), SaaS operations tools (BetterCloud), and open-source IdP/IGA projects compete across lifecycle automation and self-hosted deployments.
+
 ## SaaS/Hosted Platforms
 
-- **[Okta](https://www.okta.com/)**  
-  **Identity and access management with lifecycle management and governance**—SSO, MFA, universal directory, and **Lifecycle Management** for automated user provisioning and deprovisioning across apps . **Okta Identity Governance** adds access certification, entitlement management, and audit trails. **Best for**: enterprises wanting a mature IAM platform with governance—accepting that full lifecycle automation requires Okta Lifecycle Management and OIG add-ons.
-
-- **[Rippling](https://www.rippling.com/)**  
-  **Unified HR, IT, and finance platform**—device assignment, app access rules, and identity governance tied to the employee record. **Best for**: companies wanting IT management integrated with HR and payroll—accepting that it is a unified platform, not a standalone identity integration tool.
-
-- **[JumpCloud](https://jumpcloud.com/)**  
-  **Directory-as-a-service with device management**—identity, SSO, MDM, and RADIUS in one platform. **Best for**: SMBs wanting identity and device management without Active Directory.
-
-- **[Microsoft Entra ID](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id)**  
-  **Cloud identity control plane with Conditional Access and lifecycle workflows**—SSO, MFA, and **Lifecycle Workflows** for automated joiner-mover-leaver provisioning from HR sources. **Best for**: Microsoft-centric enterprises wanting identity as the primary control plane—accepting that full lifecycle automation requires Entra ID Governance.
-
-- **[Google Workspace](https://workspace.google.com/)**  
-  **Productivity suite with admin controls**—user lifecycle management, endpoint verification, and context-aware access across Gmail, Drive, and Meet. **Best for**: organizations standardized on Google's productivity stack.
-
-- **[Slack](https://slack.com/)**  
-  **Team chat platform with SCIM provisioning**—automated user provisioning and deprovisioning from identity providers. **Best for**: teams wanting chat with identity-driven lifecycle—accepting that SCIM provisioning requires a paid plan.
-
-- **[BetterCloud](https://www.bettercloud.com/)**  
-  **SaaS operations platform with workflow automation**—connects to Okta, Google Workspace, and hundreds of SaaS apps for onboarding/offboarding automation. **Best for**: organizations wanting no-code workflow automation across SaaS apps—accepting that it is an automation layer, not an IdP.
-
-- **[ServiceNow](https://www.servicenow.com/)**  
-  **IT service management with HR and identity integration**—HR case management, onboarding workflows, and integration with identity providers for provisioning. **Best for**: enterprises wanting ITSM-driven onboarding—accepting that identity provisioning requires integration with an IdP.
-
-- **[Envoy](https://envoy.com/)**  
-  **Workplace platform with visitor management and desk booking**—integrates with identity providers for employee access and building entry. **Best for**: organizations wanting workplace experience integrated with identity—accepting that it is a workplace platform, not an IdP.
-
-- **[Kisi](https://www.kisi.com/)**  
-  **Cloud-based physical access control**—combines hardware controllers and readers with software dashboards and a full REST API to manage building access, doors, locks, elevators, groups, members, access cards, visitor management, and video surveillance . **Best for**: organizations wanting physical access control integrated with identity—accepting that it is access control, not an IdP.
+| Platform | Description & Best For | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Workspace](https://workspace.google.com/)** | **Productivity suite with admin controls**—user lifecycle management, endpoint verification, and context-aware access across Gmail, Drive, and Meet. **Best for**: organizations standardized on Google's productivity stack. | `$6/user/mo` (Business Starter) | `14-day free trial, full Business features` | `~$350B rev (Alphabet)` |
+| **[Microsoft Entra ID](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id)** | **Cloud identity control plane with Conditional Access and lifecycle workflows**—SSO, MFA, and **Lifecycle Workflows** for automated joiner-mover-leaver provisioning from HR sources. **Best for**: Microsoft-centric enterprises wanting identity as the primary control plane—accepting that full lifecycle automation requires Entra ID Governance. | `$6/user/mo` (Entra ID P1) | `Free tier included with Azure/M365 (SSO & basic MFA, up to 50k objects)` | `~$245B rev (Microsoft)` |
+| **[Slack](https://slack.com/)** | **Team chat platform with SCIM provisioning**—automated user provisioning and deprovisioning from identity providers. **Best for**: teams wanting chat with identity-driven lifecycle—accepting that SCIM provisioning requires a paid plan. | `$7.25/user/mo` (Pro); `$12.50/user/mo` (Business+ for SCIM) | `Free forever (90-day message history, 10 integrations, no SCIM)` | `~$38B rev (Salesforce)` |
+| **[Rippling](https://www.rippling.com/)** | **Unified HR, IT, and finance platform**—device assignment, app access rules, and identity governance tied to the employee record. **Best for**: companies wanting IT management integrated with HR and payroll—accepting that it is a unified platform, not a standalone identity integration tool. | `$8/user/mo` (Platform base) | `Guided demo / custom trial (no free-forever tier)` | `$13.5B valuation` |
+| **[ServiceNow](https://www.servicenow.com/)** | **IT service management with HR and identity integration**—HR case management, onboarding workflows, and integration with identity providers for provisioning. **Best for**: enterprises wanting ITSM-driven onboarding—accepting that identity provisioning requires integration with an IdP. | `$100/user/mo` (ITSM Standard est.) | `Personal Developer Instance (free forever for dev/testing, non-prod)` | `~$11B ARR` |
+| **[Okta](https://www.okta.com/)** | **Identity and access management with lifecycle management and governance**—SSO, MFA, universal directory, and **Lifecycle Management** for automated user provisioning and deprovisioning across apps. **Okta Identity Governance** adds access certification, entitlement management, and audit trails. **Best for**: enterprises wanting a mature IAM platform with governance—accepting that full lifecycle automation requires Okta Lifecycle Management and OIG add-ons. | `$2/user/mo` (SSO); `$6/user/mo` (Lifecycle) | `30-day free trial, full Workforce Identity features` | `~$2.6B ARR` |
+| **[JumpCloud](https://jumpcloud.com/)** | **Directory-as-a-service with device management**—identity, SSO, MDM, and RADIUS in one platform. **Best for**: SMBs wanting identity and device management without Active Directory. | `$9/user/mo` (Core Directory) | `Free forever up to 10 users and 10 devices` | `$2.6B valuation` |
+| **[Envoy](https://envoy.com/)** | **Workplace platform with visitor management and desk booking**—integrates with identity providers for employee access and building entry. **Best for**: organizations wanting workplace experience integrated with identity—accepting that it is a workplace platform, not an IdP. | `$109/location/mo` (Visitors Standard) | `Free forever for 1 location (basic visitor sign-in)` | `$1.4B valuation` |
+| **[BetterCloud](https://www.bettercloud.com/)** | **SaaS operations platform with workflow automation**—connects to Okta, Google Workspace, and hundreds of SaaS apps for onboarding/offboarding automation. **Best for**: organizations wanting no-code workflow automation across SaaS apps—accepting that it is an automation layer, not an IdP. | `$3/user/mo` (est. entry tier) | `14-day free trial / guided demo for qualified teams` | `~$100M est. rev` |
+| **[Kisi](https://www.kisi.com/)** | **Cloud-based physical access control**—combines hardware controllers and readers with software dashboards and a full REST API to manage building access, doors, locks, elevators, groups, members, access cards, visitor management, and video surveillance. **Best for**: organizations wanting physical access control integrated with identity—accepting that it is access control, not an IdP. | `$29/door/mo` (Cloud Access) | `14-day free trial / demo environment` | `~$25M est. rev` |
 
 ## Open-Source GitHub Projects
 
-- **[Keycloak](https://github.com/keycloak/keycloak)**  
-  **CNCF-graduated open-source IAM**—SAML 2.0, OIDC, LDAP/AD federation, fine-grained authorization, and **event listener SPIs for lifecycle hooks** . **Workflows** (evolving) enable event-driven onboarding, inactivity handling, and lifecycle automation . **Proven in production**: Wigo4it replaced Microsoft Identity Manager with a Keycloak-based synchronization between AFAS (HR source of truth) and Entra ID—no double administration, automatic lifecycle management, and full traceability . **Best for**: teams wanting a proven IdP with lifecycle hooks—accepting that HR-to-IdP synchronization scripts must be built or sourced separately.
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+  **CNCF-graduated open-source IAM**—SAML 2.0, OIDC, LDAP/AD federation, fine-grained authorization, and **event listener SPIs for lifecycle hooks**. **Workflows** (evolving) enable event-driven onboarding, inactivity handling, and lifecycle automation. **Proven in production**: Wigo4it replaced Microsoft Identity Manager with a Keycloak-based synchronization between AFAS (HR source of truth) and Entra ID—no double administration, automatic lifecycle management, and full traceability. **Best for**: teams wanting a proven IdP with lifecycle hooks—accepting that HR-to-IdP synchronization scripts must be built or sourced separately.
 
-- **[authentik](https://github.com/goauthentik/authentik)**  
-  **Modern open-source identity provider**—built-in **SCIM provider and consumer support**, configurable enrollment/recovery stages, LDAP outpost, and declarative flow orchestration . **Best for**: teams wanting flexible, expression-based policy evaluation and SCIM provisioning—accepting that it is a younger project than Keycloak.
+- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+  **Modern open-source identity provider**—built-in **SCIM provider and consumer support**, configurable enrollment/recovery stages, LDAP outpost, and declarative flow orchestration. **Best for**: teams wanting flexible, expression-based policy evaluation and SCIM provisioning—accepting that it is a younger project than Keycloak.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)**  
-  **Cloud-native, multi-tenant IAM written in Go**—**event-sourced architecture** offering full identity audit trails, self-service user onboarding, and **customizable actions for lifecycle events** . **Best for**: teams wanting modern, event-sourced identity with strong auditability—accepting that it is a newer entrant.
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+  **UI-first IAM/SSO platform**—OAuth 2.0, OIDC, SAML 2.0, CAS, LDAP, SCIM 2.0, WebAuthn, TOTP/MFA, and **MCP**. **Policy-based authorization built in** (Casbin: ACL, RBAC, ABAC). **Single Go binary plus a database**—no JVM, no operator, no cluster required. **Best for**: teams wanting an all-in-one IdP with a web console and policy-based authorization—accepting that it is not a headless library.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)**  
-  **UI-first IAM/SSO platform**—OAuth 2.0, OIDC, SAML 2.0, CAS, LDAP, SCIM 2.0, WebAuthn, TOTP/MFA, and **MCP** . **Policy-based authorization built in** (Casbin: ACL, RBAC, ABAC) . **Single Go binary plus a database**—no JVM, no operator, no cluster required . **Best for**: teams wanting an all-in-one IdP with a web console and policy-based authorization—accepting that it is not a headless library.
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+  **Open-source Auth0 alternative**—OIDC/OAuth 2.0, SAML SSO, organization-level RBAC, multi-tenancy, and webhook-driven user lifecycle events. **Best for**: SaaS and internal platform teams wanting modern developer experience with enterprise SSO.
 
-- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)**  
-  **The most comprehensive open-source Identity Governance and Administration (IGA) platform**—out-of-the-box **joiner-mover-leaver workflows**, multi-system connector provisioning (ICF/ConnId), role lifecycle, and temporal access management . **Best for**: organizations wanting full IGA with roles, certification, and SoD policies—accepting that it is an IGA platform, not an IdP.
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+  **Cloud-native, multi-tenant IAM written in Go**—**event-sourced architecture** offering full identity audit trails, self-service user onboarding, and **customizable actions for lifecycle events**. **Best for**: teams wanting modern, event-sourced identity with strong auditability—accepting that it is a newer entrant.
 
-- **[Apache Syncope](https://github.com/apache/syncope)**  
-  **Open-source digital identity management**—identity provisioning, **lifecycle workflows (BPMN)**, reconciliation, and role-based access assignment across enterprise targets; **SCIM 2.0 support** . **Best for**: teams wanting provisioning-first identity management with workflow orchestration—accepting that it is a provisioning engine, not an SSO IdP.
+- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
+  **Open-source digital identity management**—identity provisioning, **lifecycle workflows (BPMN)**, reconciliation, and role-based access assignment across enterprise targets; **SCIM 2.0 support**. **Best for**: teams wanting provisioning-first identity management with workflow orchestration—accepting that it is a provisioning engine, not an SSO IdP.
 
-- **[Qeet ID](https://github.com/qeetgroup/qeet-id-server)**  
-  **Passkeys-first identity platform positioned as an open-source Okta alternative**—**SAML 2.0 SP and IdP, SCIM 2.0, LDAP/AD**, OIDC/OAuth 2.0, **ReBAC (Zanzibar-style)**, AI-agent identity (MCP), **hash-chained audit logs**, and SIEM streaming . **Single Go binary + PostgreSQL**—MIT licensed . **Status**: pre-1.0, feature-complete for July 2026 GA . **Best for**: teams wanting a self-hostable Okta alternative with passkeys-first authentication and SCIM provisioning—accepting pre-1.0 status and external-ops hardening still in progress.
+- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+  **The most comprehensive open-source Identity Governance and Administration (IGA) platform**—out-of-the-box **joiner-mover-leaver workflows**, multi-system connector provisioning (ICF/ConnId), role lifecycle, and temporal access management. **Best for**: organizations wanting full IGA with roles, certification, and SoD policies—accepting that it is an IGA platform, not an IdP.
 
-- **[OpenPing](https://github.com/abdullaabdullazade/openping)**  
-  **Self-hosted Slack alternative that refuses to paywall SSO/LDAP/compliance**—**OIDC and SAML SSO, LDAP/AD directory sync, compliance export (Actiance/Global Relay/CSV), SIEM log shipping**, recorded huddles, and server-to-server federation—all included in the open-source AGPL-3.0 edition . **Best for**: teams wanting chat with identity integration without per-seat enterprise taxes—accepting that it is a chat platform, not an IdP.
+- **[Qeet ID](https://github.com/qeetgroup/qeet-id-server)** [![GitHub stars](https://img.shields.io/github/stars/qeetgroup/qeet-id-server?style=social&color=white)](https://github.com/qeetgroup/qeet-id-server/stargazers)  
+  **Passkeys-first identity platform positioned as an open-source Okta alternative**—**SAML 2.0 SP and IdP, SCIM 2.0, LDAP/AD**, OIDC/OAuth 2.0, **ReBAC (Zanzibar-style)**, AI-agent identity (MCP), **hash-chained audit logs**, and SIEM streaming. **Single Go binary + PostgreSQL**—MIT licensed. **Status**: pre-1.0, feature-complete for July 2026 GA. **Best for**: teams wanting a self-hostable Okta alternative with passkeys-first authentication and SCIM provisioning—accepting pre-1.0 status and external-ops hardening still in progress.
+
+- **[OpenPing](https://github.com/abdullaabdullazade/openping)** [![GitHub stars](https://img.shields.io/github/stars/abdullaabdullazade/openping?style=social&color=white)](https://github.com/abdullaabdullazade/openping/stargazers)  
+  **Self-hosted Slack alternative that refuses to paywall SSO/LDAP/compliance**—**OIDC and SAML SSO, LDAP/AD directory sync, compliance export (Actiance/Global Relay/CSV), SIEM log shipping**, recorded huddles, and server-to-server federation—all included in the open-source AGPL-3.0 edition. **Best for**: teams wanting chat with identity integration without per-seat enterprise taxes—accepting that it is a chat platform, not an IdP.
 
 ### Additional Strong Open-Source Options
 
@@ -107,6 +107,20 @@ Star the repo if you find it useful!
 - **midPoint is the most comprehensive open-source IGA**: Out-of-the-box joiner-mover-leaver workflows, multi-system connector provisioning, role lifecycle, and temporal access management . **Apache Syncope** specializes in provisioning, lifecycle workflows (BPMN), reconciliation, and role-based access assignment .
 - **OpenPing includes identity features that competitors paywall**: **OIDC and SAML SSO, LDAP/AD directory sync, compliance export, and SIEM log shipping** are all included in the AGPL-3.0 edition—no per-seat enterprise tax . **AGPL-3.0 copyleft applies**: if you run a modified version as a network service, you must make your modified source available to its users .
 - **Rippling and BetterCloud are commercial platforms, not open-source tools**: Rippling integrates HR, IT, and finance on one employee record; BetterCloud provides no-code workflow automation across SaaS apps . Open-source alternatives require assembling IdP + IGA + workflow automation separately.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Workplace-Identity-Integration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Workplace-Identity-Integration&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Workplace Identity Integration**! If you find this curated list helpful for evaluating IAM, SCIM, and JML lifecycle tools:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your IT, security, and platform engineering teams
+
+☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
 
 ---
 
