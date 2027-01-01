@@ -1,6 +1,6 @@
 # Awesome-Workplace-Identity-Integration
 
-# Top Workplace Identity Integration Ecosystem
+## Top Workplace Identity Integration Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on HR-Driven Provisioning, SSO/SCIM Lifecycle & Self-Hosted Identity Platforms*  
