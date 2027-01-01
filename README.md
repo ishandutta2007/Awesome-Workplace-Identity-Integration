@@ -51,31 +51,31 @@ The global Identity and Access Management (IAM) and workforce identity integrati
 
 ## Open-Source GitHub Projects
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   **CNCF-graduated open-source IAM**—SAML 2.0, OIDC, LDAP/AD federation, fine-grained authorization, and **event listener SPIs for lifecycle hooks**. **Workflows** (evolving) enable event-driven onboarding, inactivity handling, and lifecycle automation. **Proven in production**: Wigo4it replaced Microsoft Identity Manager with a Keycloak-based synchronization between AFAS (HR source of truth) and Entra ID—no double administration, automatic lifecycle management, and full traceability. **Best for**: teams wanting a proven IdP with lifecycle hooks—accepting that HR-to-IdP synchronization scripts must be built or sourced separately.
 
-- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   **Modern open-source identity provider**—built-in **SCIM provider and consumer support**, configurable enrollment/recovery stages, LDAP outpost, and declarative flow orchestration. **Best for**: teams wanting flexible, expression-based policy evaluation and SCIM provisioning—accepting that it is a younger project than Keycloak.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   **UI-first IAM/SSO platform**—OAuth 2.0, OIDC, SAML 2.0, CAS, LDAP, SCIM 2.0, WebAuthn, TOTP/MFA, and **MCP**. **Policy-based authorization built in** (Casbin: ACL, RBAC, ABAC). **Single Go binary plus a database**—no JVM, no operator, no cluster required. **Best for**: teams wanting an all-in-one IdP with a web console and policy-based authorization—accepting that it is not a headless library.
 
-- **[Logto](https://github.com/logto-io/logto)** [![GitHub stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub_Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
   **Open-source Auth0 alternative**—OIDC/OAuth 2.0, SAML SSO, organization-level RBAC, multi-tenancy, and webhook-driven user lifecycle events. **Best for**: SaaS and internal platform teams wanting modern developer experience with enterprise SSO.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   **Cloud-native, multi-tenant IAM written in Go**—**event-sourced architecture** offering full identity audit trails, self-service user onboarding, and **customizable actions for lifecycle events**. **Best for**: teams wanting modern, event-sourced identity with strong auditability—accepting that it is a newer entrant.
 
-- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
+- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
   **Open-source digital identity management**—identity provisioning, **lifecycle workflows (BPMN)**, reconciliation, and role-based access assignment across enterprise targets; **SCIM 2.0 support**. **Best for**: teams wanting provisioning-first identity management with workflow orchestration—accepting that it is a provisioning engine, not an SSO IdP.
 
-- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub_Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   **The most comprehensive open-source Identity Governance and Administration (IGA) platform**—out-of-the-box **joiner-mover-leaver workflows**, multi-system connector provisioning (ICF/ConnId), role lifecycle, and temporal access management. **Best for**: organizations wanting full IGA with roles, certification, and SoD policies—accepting that it is an IGA platform, not an IdP.
 
-- **[Qeet ID](https://github.com/qeetgroup/qeet-id-server)** [![GitHub stars](https://img.shields.io/github/stars/qeetgroup/qeet-id-server?style=social&color=white)](https://github.com/qeetgroup/qeet-id-server/stargazers)  
+- **[Qeet ID](https://github.com/qeetgroup/qeet-id-server)** [![GitHub_Stars](https://img.shields.io/github/stars/qeetgroup/qeet-id-server?style=social&color=white)](https://github.com/qeetgroup/qeet-id-server/stargazers)  
   **Passkeys-first identity platform positioned as an open-source Okta alternative**—**SAML 2.0 SP and IdP, SCIM 2.0, LDAP/AD**, OIDC/OAuth 2.0, **ReBAC (Zanzibar-style)**, AI-agent identity (MCP), **hash-chained audit logs**, and SIEM streaming. **Single Go binary + PostgreSQL**—MIT licensed. **Status**: pre-1.0, feature-complete for July 2026 GA. **Best for**: teams wanting a self-hostable Okta alternative with passkeys-first authentication and SCIM provisioning—accepting pre-1.0 status and external-ops hardening still in progress.
 
-- **[OpenPing](https://github.com/abdullaabdullazade/openping)** [![GitHub stars](https://img.shields.io/github/stars/abdullaabdullazade/openping?style=social&color=white)](https://github.com/abdullaabdullazade/openping/stargazers)  
+- **[OpenPing](https://github.com/abdullaabdullazade/openping)** [![GitHub_Stars](https://img.shields.io/github/stars/abdullaabdullazade/openping?style=social&color=white)](https://github.com/abdullaabdullazade/openping/stargazers)  
   **Self-hosted Slack alternative that refuses to paywall SSO/LDAP/compliance**—**OIDC and SAML SSO, LDAP/AD directory sync, compliance export (Actiance/Global Relay/CSV), SIEM log shipping**, recorded huddles, and server-to-server federation—all included in the open-source AGPL-3.0 edition. **Best for**: teams wanting chat with identity integration without per-seat enterprise taxes—accepting that it is a chat platform, not an IdP.
 
 ### Additional Strong Open-Source Options
